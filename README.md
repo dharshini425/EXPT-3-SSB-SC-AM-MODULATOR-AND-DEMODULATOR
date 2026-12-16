@@ -1,5 +1,4 @@
 # EXPT-3-SSB-SC-AM-MODULATOR-AND-DEMODULATOR
-Simulation of SSB-SC AM modulator and demodulator using SCILAB. Demonstrates the generation of a Single Sideband Suppressed Carrier signal by selecting one sideband and recovering the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis.
 # AIM: 
 SSB-SC-AM MODULATOR AND DEMODULATOR  
 To write a program to perform SSBSC modulation and demodulation using 
@@ -39,12 +38,17 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7ab8111b-d8c1-418e-a4d1-2027aba91ba0" />
 
 
 # CALCULATION 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/175e7509-5848-4034-8121-c6d2c3d50b9d" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a17b353-b1a2-40ab-a84d-544d05fbe244" />
 
 
 # MODEL GRAPH 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/ea9124b1-7757-4f33-a2cd-7062ac0c6e06" />
 
 
 # RESULT
+thus the Simulation of SSB-SC AM modulator and demodulator using SCILAB. Demonstrates the generation of a Single Sideband Suppressed Carrier signal by selecting one sideband and recovering the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis.
